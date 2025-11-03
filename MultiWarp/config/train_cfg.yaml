@@ -1,0 +1,22 @@
+input_img_num: 2
+batch_size: 5
+data_path: /home/dongzhipeng/Projects/SV-UDIS/Datasets/UDIS-D-E/
+sub_datasets:
+  - UDIS
+  - MCOV
+model: warp.pth
+
+max_epoch: 30
+initial_lr: 0.0001
+score_print_fre: 20
+model_save_fre: 5
+continue_optimizer: True
+summary_imgs: False
+net_input_width: 512
+net_input_height: 512
+use_warp: True
+warp_cfg:
+  warp_mode: cylindrical
+  scale: 720
+use_loader_data_aug: True
+use_train_data_aug: True

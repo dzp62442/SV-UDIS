@@ -1,0 +1,16 @@
+input_img_num: 3
+batch_size: 1
+data_path: /home/dongzhipeng/Projects/SV-UDIS/Datasets/SV-UDIS-D/
+sub_datasets:
+  # - UDIS
+  - MCOV
+model: pretrain_mcov_e130.pth
+
+draw_mesh: False
+net_input_width: 512
+net_input_height: 512
+use_warp: True
+warp_cfg:  # if use_warp == True
+  warp_mode: cylindrical  # cylindrical, spherical
+  scale: 720
+use_loader_data_aug: False

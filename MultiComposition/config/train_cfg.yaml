@@ -1,0 +1,16 @@
+input_img_num: 2
+batch_size: 1
+data_path: /home/dongzhipeng/Projects/SV-UDIS/Datasets/UDIS-D-E/
+sub_datasets:
+  - UDIS
+  - MCOV
+model: composition.pth
+
+
+max_epoch: 50
+initial_lr: 0.0001
+score_print_fre: 20
+model_save_fre: 5
+continue_optimizer: True
+use_loader_data_aug: True
+use_train_data_aug: True

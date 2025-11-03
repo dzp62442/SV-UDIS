@@ -1,0 +1,8 @@
+input_img_num: 5
+batch_size: 1
+data_path: /home/dongzhipeng/Projects/SV-UDIS/Datasets/SV-UDIS-D/
+sub_datasets:
+  # - UDIS
+  - MCOV
+model: composition.pth
+draw_mesh: False
